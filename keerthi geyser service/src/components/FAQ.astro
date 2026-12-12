@@ -1,0 +1,140 @@
+---
+// FAQ Component
+---
+<section class="py-16 bg-white border-t border-gray-100">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+    
+    <div class="text-center mb-12">
+      <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 mb-4">Frequently Asked Questions</h2>
+      <p class="text-lg text-gray-600">Got questions? We've got answers. If you still need help, feel free to call us.</p>
+    </div>
+
+    <div class="space-y-4">
+      
+      <!-- Q1 -->
+      <details class="group bg-gray-50 border border-gray-200 rounded-lg p-4 cursor-pointer">
+        <summary class="flex justify-between items-center font-bold text-lg text-gray-900 list-none">
+          What is the visiting/service charge?
+          <span class="transition group-open:rotate-180">
+            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+          </span>
+        </summary>
+        <p class="text-gray-600 mt-4 leading-relaxed">Our standard visiting and diagnosis charge is just ₹249. This covers the technician's visit and inspecting the geyser. If any spare parts are required, they will be charged separately at transparent market rates.</p>
+      </details>
+
+      <!-- Q2 -->
+      <details class="group bg-gray-50 border border-gray-200 rounded-lg p-4 cursor-pointer">
+        <summary class="flex justify-between items-center font-bold text-lg text-gray-900 list-none">
+          How soon can a technician reach my home?
+          <span class="transition group-open:rotate-180">
+            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+          </span>
+        </summary>
+        <p class="text-gray-600 mt-4 leading-relaxed">We provide same-day doorstep service. Once you book, our technician will reach your location within 60 minutes anywhere in Bangalore.</p>
+      </details>
+
+      <!-- Q3 -->
+      <details class="group bg-gray-50 border border-gray-200 rounded-lg p-4 cursor-pointer">
+        <summary class="flex justify-between items-center font-bold text-lg text-gray-900 list-none">
+          Do you provide a warranty on repairs?
+          <span class="transition group-open:rotate-180">
+            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+          </span>
+        </summary>
+        <p class="text-gray-600 mt-4 leading-relaxed">Yes, absolutely! We provide a 90-day service warranty on all our repairs and replaced spare parts to ensure complete peace of mind.</p>
+      </details>
+
+      <!-- Q4 -->
+      <details class="group bg-gray-50 border border-gray-200 rounded-lg p-4 cursor-pointer">
+        <summary class="flex justify-between items-center font-bold text-lg text-gray-900 list-none">
+          Which geyser brands do you repair?
+          <span class="transition group-open:rotate-180">
+            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+          </span>
+        </summary>
+        <p class="text-gray-600 mt-4 leading-relaxed">We service all major brands including AO Smith, Racold, V-Guard, Havells, Crompton, Bajaj, and more. We also handle both storage and instant geysers.</p>
+      </details>
+
+      <!-- Q5 -->
+      <details class="group bg-gray-50 border border-gray-200 rounded-lg p-4 cursor-pointer">
+        <summary class="flex justify-between items-center font-bold text-lg text-gray-900 list-none">
+          Do you bring the spare parts?
+          <span class="transition group-open:rotate-180">
+            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+          </span>
+        </summary>
+        <p class="text-gray-600 mt-4 leading-relaxed">Yes, our technicians carry commonly required genuine spare parts like heating rods, thermostats, and valves. If a rare part is needed, we arrange it quickly at no extra visiting charge.</p>
+      </details>
+
+      <!-- Q6 -->
+      <details class="group bg-gray-50 border border-gray-200 rounded-lg p-4 cursor-pointer">
+        <summary class="flex justify-between items-center font-bold text-lg text-gray-900 list-none">
+          Which areas in Bangalore do you cover?
+          <span class="transition group-open:rotate-180">
+            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+          </span>
+        </summary>
+        <p class="text-gray-600 mt-4 leading-relaxed">We cover almost all of Bangalore, including Whitefield, Koramangala, Indiranagar, HSR Layout, Electronic City, Marathahalli, Jayanagar, Rajajinagar, and nearby areas.</p>
+      </details>
+
+    </div>
+  </div>
+</section>
+
+<!-- SEO Schema Markup for FAQ (Google Rich Snippets) -->
+<script type="application/ld+json" is:inline>
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the visiting/service charge?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Our standard visiting and diagnosis charge is just ₹249. This covers the technician's visit and inspecting the geyser. If any spare parts are required, they will be charged separately at transparent market rates."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How soon can a technician reach my home?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We provide same-day doorstep service. Once you book, our technician will reach your location within 60 minutes anywhere in Bangalore."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you provide a warranty on repairs?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, absolutely! We provide a 90-day service warranty on all our repairs and replaced spare parts to ensure complete peace of mind."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which geyser brands do you repair?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We service all major brands including AO Smith, Racold, V-Guard, Havells, Crompton, Bajaj, and more. We also handle both storage and instant geysers."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you bring the spare parts?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, our technicians carry commonly required genuine spare parts like heating rods, thermostats, and valves. If a rare part is needed, we arrange it quickly at no extra visiting charge."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which areas in Bangalore do you cover?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We cover almost all of Bangalore, including Whitefield, Koramangala, Indiranagar, HSR Layout, Electronic City, Marathahalli, Jayanagar, Rajajinagar, and nearby areas."
+      }
+    }
+  ]
+}
+</script>

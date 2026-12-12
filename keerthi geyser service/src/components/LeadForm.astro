@@ -1,0 +1,73 @@
+---
+// Lead Form Component
+---
+<div id="book-service" class="bg-white p-6 md:p-8 rounded-2xl shadow-2xl border border-gray-100 relative z-10 max-w-3xl mx-auto">
+  <h3 class="text-2xl font-bold text-gray-800 mb-2 text-center">Book Your Geyser Service</h3>
+  <p class="text-gray-500 text-center mb-6 text-sm">Fill the form below and get same-day doorstep service.</p>
+  
+  <form id="leadForm" action="https://api.web3forms.com/submit" method="POST" class="space-y-4">
+    
+    <!-- Web3Forms Hidden Fields -->
+    <input type="hidden" name="access_key" value="a596c71f-e862-4eaf-a7a5-287796b38d01">
+    <input type="hidden" name="subject" value="New Geyser Service Lead - Bangalore">
+    <input type="hidden" name="from_name" value="Keerthi Geyser Website">
+    
+    <!-- Booking ID & Redirect Hidden Fields (JS will fill these) -->
+    <input type="hidden" name="booking_id" id="booking_id" value="">
+    <input type="hidden" name="redirect" id="redirect_url" value="">
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+      <div>
+        <label class="block text-sm font-medium text-gray-700 mb-1">Full Name *</label>
+        <input type="text" name="name" required placeholder="Your Name" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-brand focus:border-brand outline-none transition bg-gray-50">
+      </div>
+      <div>
+        <label class="block text-sm font-medium text-gray-700 mb-1">Phone Number *</label>
+        <input type="tel" name="phone" required placeholder="10-digit mobile number" pattern="[0-9]{10}" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-brand focus:border-brand outline-none transition bg-gray-50">
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+      <div>
+        <label class="block text-sm font-medium text-gray-700 mb-1">Pincode *</label>
+        <input type="text" name="pincode" required placeholder="6-digit pincode" pattern="[0-9]{6}" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-brand focus:border-brand outline-none transition bg-gray-50">
+      </div>
+      <div>
+        <label class="block text-sm font-medium text-gray-700 mb-1">Address / Area *</label>
+        <input type="text" name="address" required placeholder="Your area in Bangalore" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-brand focus:border-brand outline-none transition bg-gray-50">
+      </div>
+    </div>
+
+    <div>
+      <label class="block text-sm font-medium text-gray-700 mb-1">Message / Issue *</label>
+      <textarea name="message" required rows="3" placeholder="Geyser not heating, water leakage, etc." class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-brand focus:border-brand outline-none transition bg-gray-50"></textarea>
+    </div>
+
+    <button type="submit" class="w-full bg-brand hover:bg-brandDark text-white font-bold py-4 rounded-lg transition duration-300 text-lg shadow-md mt-2">
+      Book Service Now
+    </button>
+  </form>
+</div>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const form = document.getElementById('leadForm');
+    
+    if(form) {
+      form.addEventListener('submit', function(e) {
+        // 1. Generate Unique Booking ID (e.g., KGS-123456)
+        const bookingId = 'KGS-' + Math.floor(100000 + Math.random() * 900000);
+        
+        // 2. Put it in the hidden field to send to email
+        const bookingInput = document.getElementById('booking_id') as HTMLInputElement;
+        if(bookingInput) bookingInput.value = bookingId;
+        
+        // 3. Set Redirect URL with Booking ID in query params
+        const redirectInput = document.getElementById('redirect_url') as HTMLInputElement;
+        if(redirectInput) {
+          redirectInput.value = `${window.location.origin}/thank-you?booking_id=${bookingId}`;
+        }
+      });
+    }
+  });
+</script>

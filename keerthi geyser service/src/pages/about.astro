@@ -1,0 +1,49 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+---
+<Layout title="About Us | Bangalore Geyser Care" description="Learn about Bangalore Geyser Care - the most trusted independent geyser repair and service provider in Bangalore.">
+  <Header />
+  
+  <main class="flex-grow bg-white">
+    <!-- Hero Section -->
+    <section class="bg-gray-900 py-16 md:py-24 text-center px-4">
+      <div class="max-w-3xl mx-auto">
+        <h1 class="text-3xl md:text-5xl font-extrabold text-white mb-6">About Bangalore Geyser Care</h1>
+        <p class="text-lg text-gray-300 leading-relaxed">
+          We are Bangalore's most trusted independent service provider for all your water heater and geyser needs. Dedicated to providing fast, reliable, and affordable doorstep service.
+        </p>
+      </div>
+    </section>
+
+    <!-- Content Section -->
+    <section class="py-16 px-4">
+      <div class="max-w-4xl mx-auto text-lg text-gray-700 leading-relaxed space-y-6">
+        <h2 class="text-2xl font-bold text-gray-900 mb-4">Who We Are</h2>
+        <p>
+          Founded with a simple mission — to take the hassle out of appliance repairs — <strong>Bangalore Geyser Care</strong> has grown to become a household name for geyser repair and maintenance. We understand that a broken geyser means cold showers and disrupted routines, which is why we prioritize speed and efficiency.
+        </p>
+        <p>
+          Our team consists of highly-trained, background-verified technicians who specialize in handling all types of geysers, including storage water heaters, instant geysers, and gas geysers. Whether it's a minor leakage or a major heating element failure, we have the tools and expertise to fix it on the spot.
+        </p>
+
+        <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-8">Why We Stand Out</h2>
+        <ul class="list-disc pl-6 space-y-2">
+          <li><strong>Independent Service Provider:</strong> We are not tied to any single brand, allowing us to offer unbiased, expert repairs for all major brands.</li>
+          <li><strong>Transparent Pricing:</strong> No hidden charges. Just ₹249 as a standard visiting fee, plus the cost of genuine parts if needed.</li>
+          <li><strong>Warranty Guarantee:</strong> Every repair is backed by a 90-day service warranty because we stand by the quality of our work.</li>
+          <li><strong>Doorstep Convenience:</strong> We reach your home within 60 minutes, ensuring your day isn't ruined by a faulty geyser.</li>
+        </ul>
+
+        <div class="bg-gray-50 p-6 rounded-xl border border-gray-200 mt-10 text-center">
+          <h3 class="text-xl font-bold text-gray-900 mb-2">Ready to book your service?</h3>
+          <p class="mb-4">Call us now or book online to get same-day doorstep service.</p>
+          <a href="/#book-service" class="inline-block bg-brand hover:bg-brandDark text-white font-bold py-3 px-8 rounded-lg transition shadow">Book Service @ ₹249</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</Layout>

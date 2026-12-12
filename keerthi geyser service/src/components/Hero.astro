@@ -1,0 +1,60 @@
+---
+import LeadForm from './LeadForm.astro';
+---
+<section class="w-full relative pb-16 bg-gray-50">
+  
+  <!-- Custom CSS for Blinking Price -->
+  <style is:inline>
+    @keyframes blink {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.6; transform: scale(1.05); }
+    }
+    .blink-price {
+      animation: blink 1.5s infinite;
+      display: inline-block;
+    }
+  </style>
+
+  <!-- 1. Image & Content Inside It -->
+  <div class="w-full relative bg-cover bg-center flex flex-col justify-center items-center text-center px-4 pt-16 pb-32 md:pt-20 md:pb-36" 
+       style="background-image: url('https://images.unsplash.com/photo-1584622650111-993a426fbf0a?q=80&w=1920&auto=format&fit=crop');">
+    
+    <!-- Dark Overlay for text readability -->
+    <div class="absolute inset-0 bg-black/65"></div>
+
+    <!-- Content Overlay -->
+    <div class="relative z-10 max-w-4xl mx-auto">
+      
+      <!-- Blinking Highlight Price -->
+      <div class="mb-4">
+        <span class="blink-price bg-yellow-400 text-gray-900 font-extrabold px-4 py-1.5 rounded-full text-sm md:text-base shadow-lg border border-yellow-500">
+          ⚡ Service Charges Just ₹249
+        </span>
+      </div>
+
+      <h1 class="text-3xl md:text-5xl font-extrabold text-white leading-tight mb-4 drop-shadow-md">
+        Bangalore's #1 <span class="text-brand">Geyser Repair</span> & Service
+      </h1>
+      
+      <p class="text-base md:text-lg text-gray-100 mb-6 font-medium max-w-2xl mx-auto drop-shadow">
+        Geyser not heating or leaking? Get expert doorstep service in <strong class="text-white">60 minutes</strong> anywhere in Bangalore. We provide same-day repairs with a <strong class="text-white">90-day warranty</strong>.
+      </p>
+      
+      <!-- Trust Badges in a single line/clean format -->
+      <div class="flex flex-wrap justify-center items-center gap-2 md:gap-4 text-sm md:text-base font-semibold text-white mt-4">
+        <span class="flex items-center gap-1.5"><span class="text-brand text-lg">✓</span> Same-day service</span>
+        <span class="hidden md:inline text-gray-400">|</span>
+        <span class="flex items-center gap-1.5"><span class="text-brand text-lg">✓</span> Expert technician</span>
+        <span class="hidden md:inline text-gray-400">|</span>
+        <span class="flex items-center gap-1.5"><span class="text-brand text-lg">✓</span> 90 days warranty</span>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- 2. Form Area (Overlapping the image from bottom) -->
+  <div class="max-w-4xl mx-auto px-4 relative z-20 -mt-20 md:-mt-24">
+    <LeadForm />
+  </div>
+
+</section>

@@ -1,0 +1,38 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import { getCollection } from 'astro:content';
+
+// Data fetch kar rahe hain
+const posts = (await getCollection('blog')).sort(
+  (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
+);
+
+// Terminal mein check karne ke liye
+console.log("MERE BLOG POSTS:", posts);
+---
+<Layout title="Blog | Bangalore Geyser Care" description="Read tips and guides about geyser maintenance and repair.">
+  <Header />
+  <main class="flex-grow bg-gray-50 py-16 px-4 min-h-[60vh]">
+    <div class="max-w-5xl mx-auto">
+      <h1 class="text-4xl font-extrabold text-gray-900 mb-8 text-center">Our Blog</h1>
+      
+      {posts.length === 0 ? (
+        <p class="text-center text-gray-500">No blog posts found. (Checking...)</p>
+      ) : (
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          {posts.map((post) => (
+            <a href={`/blog/${post.id}`} class="bg-white rounded-2xl shadow-sm border border-gray-100 p-6 hover:shadow-lg transition block">
+              <p class="text-sm text-gray-500 mb-2">{post.data.pubDate.toLocaleDateString()}</p>
+              <h2 class="text-2xl font-bold text-gray-900 mb-2">{post.data.title}</h2>
+              <p class="text-gray-600 mb-4">{post.data.description}</p>
+              <span class="text-brand font-bold">Read More →</span>
+            </a>
+          ))}
+        </div>
+      )}
+    </div>
+  </main>
+  <Footer />
+</Layout>

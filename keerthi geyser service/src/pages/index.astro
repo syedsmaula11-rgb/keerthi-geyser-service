@@ -1,0 +1,27 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Hero from '../components/Hero.astro';
+import Services from '../components/Services.astro';
+import WhyChooseUs from '../components/WhyChooseUs.astro';
+import HowItWorks from '../components/HowItWorks.astro';
+import Testimonials from '../components/Testimonials.astro';
+import ServiceAreas from '../components/ServiceAreas.astro';
+import FAQ from '../components/FAQ.astro';
+import SEOKeywords from '../components/SEOKeywords.astro'; // Naya Import
+import Footer from '../components/Footer.astro';
+---
+<Layout title="Bangalore Geyser Care | Best Geyser Repair in Bangalore" description="Expert geyser repair, installation, and maintenance services in Bangalore. Same-day doorstep service with warranty. Book now!">
+  <Header />
+  <main class="flex-grow">
+    <Hero />
+    <Services />
+    <WhyChooseUs />
+    <HowItWorks />
+    <Testimonials />
+    <ServiceAreas />
+    <FAQ />
+    <SEOKeywords /> <!-- Footer ke theek upar add kiya -->
+  </main>
+  <Footer />
+</Layout>

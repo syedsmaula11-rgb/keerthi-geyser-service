@@ -1,0 +1,69 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import LeadForm from '../components/LeadForm.astro'; // Form reuse kar rahe hain
+---
+<Layout title="Contact Us | Bangalore Geyser Care" description="Contact Bangalore Geyser Care for fast geyser repair. Call 74835 99919 or book online.">
+  <Header />
+  
+  <main class="flex-grow bg-gray-50 py-16 px-4">
+    <div class="max-w-7xl mx-auto">
+      
+      <div class="text-center mb-12">
+        <h1 class="text-3xl md:text-5xl font-extrabold text-gray-900 mb-4">Contact Us</h1>
+        <p class="text-lg text-gray-600 max-w-2xl mx-auto">Have an emergency? Call us directly or fill out the form. We are here to help!</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+        
+        <!-- Left Side: Contact Info -->
+        <div class="space-y-8">
+          <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-gray-900 mb-6">Get In Touch</h2>
+            
+            <div class="space-y-6">
+              <!-- Phone -->
+              <div class="flex items-start gap-4">
+                <div class="w-12 h-12 bg-brand/10 text-brand rounded-full flex items-center justify-center text-xl flex-shrink-0">📞</div>
+                <div>
+                  <h3 class="font-bold text-gray-900">Call Us</h3>
+                  <p class="text-gray-600">Available 24/7 for bookings</p>
+                  <a href="tel:+917483599919" class="text-brand font-bold text-lg hover:underline">+91 74835 99919</a>
+                </div>
+              </div>
+
+              <!-- WhatsApp -->
+              <div class="flex items-start gap-4">
+                <div class="w-12 h-12 bg-green-50 text-[#25D366] rounded-full flex items-center justify-center text-xl flex-shrink-0">💬</div>
+                <div>
+                  <h3 class="font-bold text-gray-900">WhatsApp</h3>
+                  <p class="text-gray-600">Send us your geyser photo for a quick quote</p>
+                  <a href="https://wa.me/917483599919" target="_blank" class="text-[#25D366] font-bold text-lg hover:underline">Chat on WhatsApp</a>
+                </div>
+              </div>
+
+              <!-- Location -->
+              <div class="flex items-start gap-4">
+                <div class="w-12 h-12 bg-gray-100 text-gray-600 rounded-full flex items-center justify-center text-xl flex-shrink-0">📍</div>
+                <div>
+                  <h3 class="font-bold text-gray-900">Service Area</h3>
+                  <p class="text-gray-600">Bangalore, Karnataka</p>
+                  <p class="text-gray-600 text-sm mt-1">Serving all major localities including Whitefield, Koramangala, HSR, Indiranagar & more.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Side: Form -->
+        <div>
+          <LeadForm />
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <Footer />
+</Layout>

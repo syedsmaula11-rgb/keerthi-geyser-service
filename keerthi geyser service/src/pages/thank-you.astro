@@ -1,0 +1,82 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+---
+<Layout title="Booking Confirmed | Bangalore Geyser Care" description="Your geyser service booking is confirmed.">
+  <Header />
+  
+  <main class="flex-grow flex items-center justify-center py-20 px-4 bg-gray-50">
+    <div class="max-w-2xl w-full bg-white p-8 md:p-12 rounded-3xl shadow-xl text-center border border-gray-100 relative overflow-hidden">
+      
+      <!-- Top Green Border decoration -->
+      <div class="absolute top-0 left-0 w-full h-2 bg-brand"></div>
+
+      <!-- Success Icon -->
+      <div class="w-24 h-24 bg-green-50 rounded-full flex items-center justify-center mx-auto mb-6">
+        <svg class="w-12 h-12 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path>
+        </svg>
+      </div>
+      
+      <h1 class="text-3xl md:text-4xl font-extrabold text-gray-900 mb-4">Booking Confirmed! 🎉</h1>
+      <p class="text-gray-600 mb-8 text-lg">
+        Thank you for choosing <strong>Bangalore Geyser Care</strong>. Your request has been received successfully.
+      </p>
+      
+      <!-- Booking ID Display Box -->
+      <div class="bg-gray-50 p-6 md:p-8 rounded-2xl border border-gray-200 mb-8 max-w-md mx-auto">
+        <p class="text-sm text-gray-500 mb-1 uppercase tracking-widest font-bold">Your Booking ID</p>
+        <!-- Ye ID URL se aayegi -->
+        <p id="display-booking-id" class="text-4xl font-mono font-extrabold text-brand tracking-wider mb-2">Loading...</p>
+        <p class="text-xs text-gray-500">Please save or screenshot this ID for future reference.</p>
+      </div>
+
+      <!-- Next Steps -->
+      <div class="text-left bg-blue-50 p-6 rounded-xl border border-blue-100 mb-8">
+        <h3 class="font-bold text-gray-900 mb-3 text-lg flex items-center gap-2">
+          <span class="text-xl">📞</span> What happens next?
+        </h3>
+        <ul class="space-y-2 text-gray-700 text-sm">
+          <li class="flex items-start gap-2"><span class="text-brand font-bold">1.</span> Our team will call you within <strong>5-10 minutes</strong> to confirm your address.</li>
+          <li class="flex items-start gap-2"><span class="text-brand font-bold">2.</span> A technician will be assigned and reach your location within <strong>60 minutes</strong>.</li>
+          <li class="flex items-start gap-2"><span class="text-brand font-bold">3.</span> Standard service charge is <strong>₹249</strong> (plus parts if required).</li>
+        </ul>
+      </div>
+
+      <!-- CTA Buttons -->
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="tel:+917483599919" class="bg-brand hover:bg-brandDark text-white font-bold py-3.5 px-8 rounded-lg transition shadow-md flex items-center justify-center gap-2">
+          📞 Call Us Now
+        </a>
+        <a href="https://wa.me/917483599919" target="_blank" class="bg-[#25D366] hover:bg-green-600 text-white font-bold py-3.5 px-8 rounded-lg transition shadow-md flex items-center justify-center gap-2">
+          💬 WhatsApp Us
+        </a>
+      </div>
+      
+      <div class="mt-8">
+        <a href="/" class="text-gray-500 hover:text-brand font-medium transition underline decoration-gray-300 underline-offset-4">Back to Homepage</a>
+      </div>
+
+    </div>
+  </main>
+  
+  <Footer />
+</Layout>
+
+<script>
+  // URL se Booking ID nikal kar screen par dikhane ka logic
+  document.addEventListener('DOMContentLoaded', () => {
+    const urlParams = new URLSearchParams(window.location.search);
+    const bookingId = urlParams.get('booking_id');
+    const displayElement = document.getElementById('display-booking-id');
+    
+    if (bookingId && displayElement) {
+      displayElement.textContent = bookingId;
+    } else if (displayElement) {
+      displayElement.textContent = "N/A";
+      displayElement.classList.replace('text-brand', 'text-gray-500');
+      displayElement.classList.replace('text-4xl', 'text-2xl');
+    }
+  });
+</script>
